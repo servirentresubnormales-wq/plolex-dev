@@ -1,42 +1,142 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Plolex Dev | Minecraft a medida para streamers</title>
+<meta name="description" content="Eventos, series con historia, hardcore y servidores de Minecraft a medida para streamers y creadores. Discord: plolex" />
+<meta name="theme-color" content="#a62843" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Plolex Dev | Minecraft a medida para streamers" />
+<meta property="og:description" content="Eventos, series con historia, hardcore y servidores de Minecraft a medida. Discord: plolex" />
+<meta property="og:url" content="https://servirentresubnormales-wq.github.io/plolex-dev/" />
+<meta property="og:image" content="https://servirentresubnormales-wq.github.io/plolex-dev/media/portada.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://servirentresubnormales-wq.github.io/plolex-dev/" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="preload" href="/fonts/pixelify.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<a class="saltar" href="#trabajos" data-t="saltar">Saltar a los trabajos</a>
 
-    <!-- ======= SEO BÁSICO ======= -->
-    <title>plolex — Developer de Minecraft</title>
-    <meta
-      name="description"
-      content="Portafolio de plolex, configurador y administrador de servidores de Minecraft especializado en plugins, modalidades (Survival, Gens, FullPvP, BoxPvP) y redes con proxy."
-    />
-    <meta name="author" content="plolex" />
-    <link rel="canonical" href="https://plolex144-commits.github.io/DEVELOPER-DE-MINECRAFT-Plolex/" />
+<header class="barra">
+  <a class="marca" href="#inicio"><img src="/media/logo.png" alt="" width="44" height="44" />Plolex Dev</a>
+  <nav aria-label="Secciones">
+    <a href="#trabajos" data-t="nav1">Trabajos</a>
+    <a href="#hago" data-t="nav2">Qué hago</a>
+    <a href="#servidores" data-t="nav3">Servidores</a>
+    <a href="#contacto" data-t="nav4">Contacto</a>
+  </nav>
+  <button class="idioma" type="button" id="idioma" lang="en" aria-label="Switch to English">English</button>
+</header>
 
-    <!-- ======= OPEN GRAPH (vista previa al compartir el enlace) ======= -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="plolex — Developer de Minecraft" />
-    <meta
-      property="og:description"
-      content="Configuración, desarrollo y administración de servidores y redes de Minecraft: plugins, modalidades y proxies."
-    />
-    <meta property="og:image" content="/og-image.png" />
-    <meta property="og:url" content="https://plolex144-commits.github.io/DEVELOPER-DE-MINECRAFT-Plolex/" />
-    <meta name="twitter:card" content="summary_large_image" />
+<main>
+<section class="portada" id="inicio">
+  <video id="fondo" src="/media/portada.mp4" poster="/media/portada.jpg" autoplay muted loop playsinline aria-hidden="true" tabindex="-1"></video>
+  <div class="portada-texto">
+    <h1 data-t="h1">Tu Minecraft, hecho para tu directo</h1>
+    <p data-t="sub">Eventos, series con historia, hardcore y servidores a medida para streamers y creadores.</p>
+    <div class="acciones">
+      <button class="boton claro" type="button" data-copiar data-t="copiar">Copiar mi Discord</button>
+      <a class="boton" href="#trabajos" data-t="ver">Ver trabajos</a>
+    </div>
+  </div>
+  <button class="pausa" type="button" id="pausa" data-t="pausa">Pausar vídeo</button>
+</section>
 
-    <!-- Favicon: sustituye /favicon.svg por tu propio icono cuando quieras -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<section class="bloque" id="trabajos">
+  <h2 data-t="t_h">Míralo en acción</h2>
+  <p class="entrada" data-t="t_p">Tres clips grabados dentro del juego. Dale al play, tienen sonido.</p>
+  <div class="clips">
+    <article>
+      <video src="/media/muerte.mp4" poster="/media/muerte.jpg" controls playsinline preload="none" aria-label="Clip: el mundo se deshace al morir"></video>
+      <h3 data-t="c1_h">El mundo se deshace</h3>
+      <p data-t="c1_p">Al morir, el mundo se rompe bloque a bloque, sube el contador de intentos y empieza otro con semilla nueva. Todo solo.</p>
+    </article>
+    <article>
+      <video src="/media/perro.mp4" poster="/media/perro.jpg" controls playsinline preload="none" aria-label="Clip: un dragón se lleva a tu perro"></video>
+      <h3 data-t="c2_h">Un dragón se lleva a tu perro</h3>
+      <p data-t="c2_p">Un hardcore con un motivo para pasárselo: tienes que ir al End a por él, y si mueres empiezas de cero.</p>
+    </article>
+    <article>
+      <video src="/media/portales.mp4" poster="/media/portales.jpg" controls playsinline preload="none" aria-label="Clip: tres portales animados"></video>
+      <h3 data-t="c3_h">Tres portales, tres mundos</h3>
+      <p data-t="c3_p">Portales que se montan piedra a piedra y llevan a mundos con su propio guardián, armadura y música.</p>
+    </article>
+  </div>
+</section>
 
-    <!-- Tipografías -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<section class="mundos" aria-label="Mundos propios">
+  <figure><img src="/media/mundo-mar.jpg" alt="Ciudad sumergida de torres verdes con tejados dorados" loading="lazy" width="1280" height="550" /><figcaption data-t="m1">El Mar de Antes</figcaption></figure>
+  <figure><img src="/media/mundo-tormenta.jpg" alt="Islas flotantes con torres moradas bajo una tormenta" loading="lazy" width="1280" height="550" /><figcaption data-t="m2">La Tormenta Eterna</figcaption></figure>
+  <figure><img src="/media/mundo-noche.jpg" alt="Pirámide de noche con un gran ojo verde en el cielo" loading="lazy" width="1280" height="550" /><figcaption data-t="m3">La Noche del Faraón</figcaption></figure>
+</section>
+
+<section class="bloque" id="hago">
+  <h2 data-t="q_h">Qué puedo hacer para ti</h2>
+  <div class="evento">
+    <div>
+      <h3 data-t="e_h">Eventos de Minecraft</h3>
+      <p data-t="e_p">Para jugar con otros creadores o con tu comunidad. Preparo el mundo, las reglas, las pruebas y lo que tiene que pasar en cada momento.</p>
+      <h4 data-t="e_h2">¿Y si el chat juega contra ti?</h4>
+      <p data-t="e_p2">ChatControl es un mod mío que une el chat de Twitch con Minecraft. Tus espectadores escriben un número y te cambia la partida.</p>
+    </div>
+    <ul class="chat" aria-label="Ejemplos de lo que puede hacer el chat">
+      <li><b>1</b><span data-t="ch1">Aparece un zombi</span></li>
+      <li><b>5</b><span data-t="ch2">Aparece un creeper</span></li>
+      <li><b>6</b><span data-t="ch3">Empieza una tormenta</span></li>
+      <li><b>7</b><span data-t="ch4">Te teletransporta a otro sitio</span></li>
+      <li><b>10</b><span data-t="ch5">Llueven gallinas</span></li>
+    </ul>
+  </div>
+  <dl class="servicios">
+    <div><dt data-t="s1_h">Series con historia</dt><dd data-t="s1_p">Capítulos, misiones y personajes para que cada directo tenga algo que contar.</dd></div>
+    <div><dt data-t="s2_h">Hardcore a medida</dt><dd data-t="s2_p">Cinemática de muerte, contador de intentos y mundo nuevo automático.</dd></div>
+    <div><dt data-t="s3_h">Jefes y portales</dt><dd data-t="s3_p">Modelos, animaciones y ataques propios, no los de siempre.</dd></div>
+    <div><dt data-t="s4_h">Menús y marco de cámara</dt><dd data-t="s4_p">El menú del juego y el marco de tu directo, con tu nombre y el mismo estilo.</dd></div>
+    <div><dt data-t="s5_h">Servidores y redes</dt><dd data-t="s5_p">Plugins, permisos, economía y proxies para unir varios servidores.</dd></div>
+  </dl>
+</section>
+
+<section class="bloque" id="servidores">
+  <h2 data-t="sv_h">Servidores en los que he trabajado</h2>
+  <p class="entrada" data-t="sv_p">Más de 3 años configurando servidores: Survival, Gens, FullPvP y BoxPvP.</p>
+  <ul class="servidores">
+    <li class="grande"><b>Vertex</b><span data-t="v1">Red con proxy y modalidad Gens: generadores, rangos y economía. Estuvo abierta 24/7 y pasó de los 10 jugadores a la vez.</span></li>
+    <li><b>MineOp</b><span data-t="v2">Survival con plugins de progresión</span></li>
+    <li><b>LuxoMC</b><span data-t="v3">Survival con sistemas a medida</span></li>
+    <li><b>Enderiam</b><span data-t="v4">Survival montado desde cero</span></li>
+    <li><b>NexusMC</b><span data-t="v5">Survival con progresión completa</span></li>
+    <li><b>HyperVox</b><span data-t="v6">Survival centrado en el rendimiento</span></li>
+  </ul>
+</section>
+
+<section class="contacto" id="contacto">
+  <div>
+    <h2 data-t="k_h">¿Hacemos el tuyo?</h2>
+    <p data-t="k_p">Escríbeme por Discord con estas tres cosas y te digo precio y plazo antes de empezar:</p>
+    <ol>
+      <li data-t="k1">Tu idea, aunque sea una frase</li>
+      <li data-t="k2">Tu versión de Minecraft</li>
+      <li data-t="k3">Para cuándo lo necesitas</li>
+    </ol>
+  </div>
+  <div class="tarjeta">
+    <img src="/media/logo.png" alt="Avatar de Plolex: personaje de Minecraft vestido de negro" width="120" height="120" />
+    <p class="usuario"><span>Discord</span>plolex</p>
+    <button class="boton claro" type="button" data-copiar data-t="copiar">Copiar mi Discord</button>
+    <a href="https://www.youtube.com/channel/UCd7iAvD15a_olcw6QN2hpoQ" target="_blank" rel="noopener">YouTube</a>
+    <a href="mailto:plolex144@gmail.com">plolex144@gmail.com</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p data-t="f1">Uso herramientas de IA en parte del trabajo.</p>
+  <p data-t="f2">No es un producto oficial de Minecraft. No está aprobado por Mojang o Microsoft ni asociado a ellos.</p>
+</footer>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
 </html>

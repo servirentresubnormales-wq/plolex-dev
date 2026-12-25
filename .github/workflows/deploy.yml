@@ -29,9 +29,6 @@ jobs:
       - name: Instalar dependencias
         run: npm install
 
-      - name: Instalar dependencias
-        run: npm ci
-
       - name: Compilar proyecto
         run: npm run build
 
