@@ -10,7 +10,7 @@
 * { box-sizing: border-box; margin: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 64px; -webkit-text-size-adjust: 100%; }
 body { background: var(--rojo); color: var(--blanco); font: 400 1.0625rem/1.6 Rubik, system-ui, sans-serif; }
-h1, h2, h3, dt, .marca, .servidores b, .usuario { font-family: 'Pixelify Sans', Rubik, sans-serif; font-weight: 600; line-height: 1.08; text-wrap: balance; }
+h1, h2, h3, dt, .marca, .usuario { font-family: 'Pixelify Sans', Rubik, sans-serif; font-weight: 600; line-height: 1.08; text-wrap: balance; }
 h2 { font-size: clamp(2.1rem, 5vw, 3.6rem); }
 h3 { font-size: 1.6rem; }
 p { max-width: 60ch; text-wrap: pretty; }
@@ -67,13 +67,6 @@ h1 { font-size: clamp(2.7rem, 7.6vw, 5.8rem); max-width: 13ch; text-shadow: 0 4p
 .servicios dt { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
 .servicios dd { margin: 0; font-size: 1.1rem; }
 
-#servidores { padding-top: 0; }
-.servidores { list-style: none; padding: 0; margin-top: 40px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
-.servidores li { background: var(--rojo-hondo); padding: 22px 20px; }
-.servidores b { display: block; font-size: 1.5rem; margin-bottom: 8px; }
-.servidores .grande { grid-column: 1 / -1; padding: 30px 28px; background: var(--negro); }
-.servidores .grande b { font-size: 2.4rem; }
-
 .contacto { display: grid; grid-template-columns: 1.3fr minmax(280px, 400px); gap: clamp(40px, 7vw, 110px); align-items: center; padding: clamp(64px, 9vw, 120px) var(--lado); background: var(--negro); }
 .contacto h2 { font-size: clamp(2.5rem, 6.4vw, 4.8rem); }
 .contacto p { margin-top: 18px; font-size: 1.15rem; }
@@ -95,8 +88,7 @@ footer { padding: 28px var(--lado) 40px; background: var(--negro); color: var(--
   .mundos { grid-template-columns: 1fr; }
   .evento, .contacto { grid-template-columns: 1fr; }
   .servicios div { grid-template-columns: 1fr; }
-  .servidores { grid-template-columns: 1fr 1fr; }
   .portada-texto { padding-bottom: 96px; }
 }
-@media (max-width: 460px) { .servidores { grid-template-columns: 1fr; } .acciones { flex-direction: column; align-items: flex-start; gap: 14px; } }
+@media (max-width: 460px) { .acciones { flex-direction: column; align-items: flex-start; gap: 14px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
