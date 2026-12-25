@@ -1,28 +1,38 @@
 // Textos en inglés. Los españoles están en index.html.
 const en = {
-  saltar: 'Skip to the work', nav1: 'Work', nav2: 'Services', nav4: 'Contact',
+  saltar: 'Skip to the work', nav1: 'Work', nav2: 'Services', nav3: 'How I work', nav5: 'Price and payment', nav4: 'Contact',
   h1: 'Minecraft, built for your stream',
-  sub: 'Custom events and series for streamers and YouTubers, with story, bosses and cutscenes.',
-  copiar: 'Copy my Discord', ver: 'See the work', pausa: 'Pause video',
+  sub: 'I make custom events and series for streamers and YouTubers, with story, bosses and cutscenes. All you have to do is play.',
+  copiar: 'Copy my Discord: plolex', copiar2: 'Copy the message', ver: 'See the work', pausa: 'Pause video',
   t_h: 'See it in action', t_p: 'Three clips recorded in game, with Spanish captions. Press play, they have sound.',
   c1_h: 'The world falls apart', c1_p: 'When you die, the world breaks block by block, the attempt counter goes up and a new one starts with a fresh seed. All automatic.',
   c2_h: 'A dragon takes your dog', c2_p: 'A hardcore run with a reason to finish it: go to the End to get him back, and if you die you start over.',
   c3_h: 'Three portals, three worlds', c3_p: 'Portals that build themselves stone by stone and lead to worlds with their own guardian, armor and music.',
   m1: 'The Sea Before', m2: 'The Eternal Storm', m3: "The Pharaoh's Night",
-  q_h: 'What I can make for you', q_p: 'Over 3 years working with Minecraft, now only on events and series.',
+  q_h: 'What I do', q_p: 'Over 3 years working with Minecraft, now only on events and series.',
   e_h: 'Minecraft events', e_p: 'To play with other creators or with your community. I set up the world, the rules, the challenges and what has to happen at each moment.',
   s1_h: 'Story series', s1_p: 'Chapters, quests and characters, so every stream has something to tell.',
   s2_h: 'Custom hardcore', s2_p: 'Death cutscene, attempt counter and an automatic new world.',
   s3_h: 'Bosses and portals', s3_p: 'Original models, animations and attacks, not the usual ones.',
   s4_h: 'Menus and camera frame', s4_p: 'The game menu and your stream frame, with your name and one shared style.',
   s5_h: 'The event server', s5_p: 'Set up just for that day and your guests, with everything tested beforehand.',
-  k_h: 'Shall we make yours?', k_p: 'Message me on Discord with these three things and I will tell you the price and deadline before starting:',
-  k1: 'Your idea, even one sentence', k2: 'Your Minecraft version', k3: 'When you need it',
+  w_h: 'How I work', w_p: 'From your first message to the stream, in five steps.',
+  w1_h: 'You tell me your idea', w1_p: 'On Discord. One sentence, your Minecraft version and the date of the stream are enough.',
+  w2_h: 'I give you a price and a deadline', w2_p: 'In writing and before starting, with a list of what is included. If it does not suit you, you pay nothing.',
+  w3_h: 'You pay half and I start', w3_p: 'I show you on video how it is going, so there are no surprises.',
+  w4_h: 'You ask for changes', w4_p: 'Two rounds of changes are included in the price.',
+  w5_h: 'You pay the rest and I deliver it', w5_p: 'You get the file ready to install, and I explain how to set it up.',
+  p_h: 'Price and payment', p_p: 'Every job is different, so I give you the price once I know your idea. It is a fixed price: it does not go up halfway through.',
+  p1_h: 'What the price depends on', p1_a: 'How big it is: one cutscene does not cost the same as a whole series', p1_b: 'How many bosses, models and animations have to be made', p1_c: 'How many people will play', p1_d: 'When you need it',
+  p2_h: 'How you pay', p2_a: 'Half before I start', p2_b: 'The other half when it is finished, before you get the final file', p2_c: 'By PayPal, Bizum or bank transfer, whatever we agree on Discord', p2_d: 'If you want to add something new later, I give you its price before making it',
+  k_h: 'Message me', k1: 'On Discord, open Friends and click Add Friend', k2: 'Paste my username: plolex', k3: 'Send me this message with your details',
+  k_m: 'Hi, I come from your website. I want a Minecraft event or series. My idea is: ___. My version: ___. I need it by: ___. My channel: ___.',
+  k_c: 'No Discord?', k_y: 'See my YouTube',
   f1: 'I use AI tools for part of the work.', f2: 'Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.',
 }
 const extra = {
-  es: { ok: 'Copiado. Búscame en Discord: plolex', mal: 'Mi Discord es: plolex', seguir: 'Reproducir vídeo', titulo: document.title },
-  en: { ok: 'Copied. Find me on Discord: plolex', mal: 'My Discord is: plolex', seguir: 'Play video', titulo: 'Plolex Dev | Custom Minecraft for streamers' },
+  es: { ok: 'Copiado. Búscame en Discord: plolex', mal: 'Mi Discord es: plolex', ok2: 'Mensaje copiado. Mándamelo por Discord: plolex', mal2: 'No se ha podido copiar. Selecciona el texto a mano', seguir: 'Reproducir vídeo', titulo: document.title },
+  en: { ok: 'Copied. Find me on Discord: plolex', mal: 'My Discord is: plolex', ok2: 'Message copied. Send it to me on Discord: plolex', mal2: 'Could not copy it. Select the text by hand', seguir: 'Play video', titulo: 'Plolex Dev | Custom Minecraft for streamers' },
 }
 const textos = [...document.querySelectorAll('[data-t]')]
 const es = Object.fromEntries(textos.map((n) => [n.dataset.t, n.textContent]))
@@ -56,8 +66,10 @@ if (pedido ? pedido === 'en' : !navigator.language.toLowerCase().startsWith('es'
 const aviso = document.getElementById('aviso')
 let reloj
 document.querySelectorAll('[data-copiar]').forEach((b) => b.addEventListener('click', async () => {
-  let mensaje = extra[idioma].ok
-  try { await navigator.clipboard.writeText('plolex') } catch { mensaje = extra[idioma].mal }
+  const esMensaje = b.dataset.copiar.startsWith('#')
+  const texto = esMensaje ? document.querySelector(b.dataset.copiar).textContent : b.dataset.copiar
+  let mensaje = esMensaje ? extra[idioma].ok2 : extra[idioma].ok
+  try { await navigator.clipboard.writeText(texto) } catch { mensaje = esMensaje ? extra[idioma].mal2 : extra[idioma].mal }
   aviso.textContent = mensaje
   aviso.classList.add('ver')
   clearTimeout(reloj)

@@ -25,6 +25,8 @@
   <nav aria-label="Secciones">
     <a href="#trabajos" data-t="nav1">Trabajos</a>
     <a href="#hago" data-t="nav2">Qué hago</a>
+    <a href="#trabajo" data-t="nav3">Cómo trabajo</a>
+    <a href="#pago" data-t="nav5">Precio y pago</a>
     <a href="#contacto" data-t="nav4">Contacto</a>
   </nav>
   <button class="idioma" type="button" id="idioma" lang="en" aria-label="Switch to English">English</button>
@@ -35,9 +37,9 @@
   <video id="fondo" src="/media/portada.mp4" poster="/media/portada.jpg" autoplay muted loop playsinline aria-hidden="true" tabindex="-1"></video>
   <div class="portada-texto">
     <h1 data-t="h1">Tu Minecraft, hecho para tu directo</h1>
-    <p data-t="sub">Eventos y series a medida para streamers y youtubers, con historia, jefes y cinemáticas.</p>
+    <p data-t="sub">Hago eventos y series a medida para streamers y youtubers, con historia, jefes y cinemáticas. Tú solo tienes que jugarlo.</p>
     <div class="acciones">
-      <button class="boton claro" type="button" data-copiar data-t="copiar">Copiar mi Discord</button>
+      <button class="boton claro" type="button" data-copiar="plolex" data-t="copiar">Copiar mi Discord: plolex</button>
       <a class="boton" href="#trabajos" data-t="ver">Ver trabajos</a>
     </div>
   </div>
@@ -73,7 +75,7 @@
 </section>
 
 <section class="bloque" id="hago">
-  <h2 data-t="q_h">Qué puedo hacer para ti</h2>
+  <h2 data-t="q_h">Qué hago</h2>
   <p class="entrada" data-t="q_p">Más de 3 años trabajando con Minecraft, ahora solo en eventos y series.</p>
   <div class="evento">
     <div>
@@ -91,22 +93,62 @@
   </dl>
 </section>
 
+<section class="trabajo" id="trabajo">
+  <div class="bloque">
+    <h2 data-t="w_h">Cómo trabajo</h2>
+    <p class="entrada" data-t="w_p">De tu primer mensaje al directo, en cinco pasos.</p>
+    <ol class="pasos">
+      <li><h3 data-t="w1_h">Me cuentas tu idea</h3><p data-t="w1_p">Por Discord. Vale con una frase, tu versión de Minecraft y la fecha del directo.</p></li>
+      <li><h3 data-t="w2_h">Te digo precio y plazo</h3><p data-t="w2_p">Por escrito y antes de empezar, con la lista de lo que incluye. Si no te encaja, no pagas nada.</p></li>
+      <li><h3 data-t="w3_h">Pagas la mitad y empiezo</h3><p data-t="w3_p">Te voy enseñando en vídeo cómo queda, para que no haya sorpresas.</p></li>
+      <li><h3 data-t="w4_h">Pides tus cambios</h3><p data-t="w4_p">Tienes dos rondas de cambios incluidas en el precio.</p></li>
+      <li><h3 data-t="w5_h">Pagas el resto y te lo entrego</h3><p data-t="w5_p">Recibes el archivo listo para instalar y te explico cómo ponerlo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="bloque" id="pago">
+  <h2 data-t="p_h">Precio y pago</h2>
+  <p class="entrada" data-t="p_p">Cada encargo es distinto, así que el precio te lo doy al conocer tu idea. Es cerrado: no sube a mitad del trabajo.</p>
+  <div class="pago">
+    <div>
+      <h3 data-t="p1_h">De qué depende el precio</h3>
+      <ul>
+        <li data-t="p1_a">Lo grande que sea: una cinemática no cuesta lo mismo que una serie entera</li>
+        <li data-t="p1_b">Cuántos jefes, modelos y animaciones haya que crear</li>
+        <li data-t="p1_c">Cuánta gente va a jugar</li>
+        <li data-t="p1_d">Para cuándo lo necesitas</li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-t="p2_h">Cómo se paga</h3>
+      <ul>
+        <li data-t="p2_a">La mitad antes de empezar</li>
+        <li data-t="p2_b">La otra mitad al terminar, antes de recibir el archivo final</li>
+        <li data-t="p2_c">Por PayPal, Bizum o transferencia, lo que acordemos por Discord</li>
+        <li data-t="p2_d">Si luego quieres añadir algo nuevo, te doy su precio antes de hacerlo</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="contacto" id="contacto">
   <div>
-    <h2 data-t="k_h">¿Hacemos el tuyo?</h2>
-    <p data-t="k_p">Escríbeme por Discord con estas tres cosas y te digo precio y plazo antes de empezar:</p>
+    <h2 data-t="k_h">Escríbeme</h2>
     <ol>
-      <li data-t="k1">Tu idea, aunque sea una frase</li>
-      <li data-t="k2">Tu versión de Minecraft</li>
-      <li data-t="k3">Para cuándo lo necesitas</li>
+      <li data-t="k1">En Discord, entra en Amigos y pulsa Añadir amigo</li>
+      <li data-t="k2">Pega mi usuario: plolex</li>
+      <li data-t="k3">Mándame este mensaje con tus datos</li>
     </ol>
+    <p class="mensaje" id="mensaje" data-t="k_m">Hola, vengo de tu web. Quiero un evento o una serie de Minecraft. Mi idea es: ___. Mi versión: ___. Lo necesito para: ___. Mi canal: ___.</p>
+    <button class="boton" type="button" data-copiar="#mensaje" data-t="copiar2">Copiar el mensaje</button>
   </div>
   <div class="tarjeta">
     <img src="/media/logo.png" alt="Avatar de Plolex: personaje de Minecraft vestido de negro" width="120" height="120" />
     <p class="usuario"><span>Discord</span>plolex</p>
-    <button class="boton claro" type="button" data-copiar data-t="copiar">Copiar mi Discord</button>
-    <a href="https://www.youtube.com/channel/UCd7iAvD15a_olcw6QN2hpoQ" target="_blank" rel="noopener">YouTube</a>
-    <a href="mailto:plolex144@gmail.com">plolex144@gmail.com</a>
+    <button class="boton claro" type="button" data-copiar="plolex" data-t="copiar">Copiar mi Discord: plolex</button>
+    <a href="https://www.youtube.com/channel/UCd7iAvD15a_olcw6QN2hpoQ" target="_blank" rel="noopener" data-t="k_y">Ver mi YouTube</a>
+    <p class="correo"><span data-t="k_c">¿No usas Discord?</span> <a href="mailto:plolex144@gmail.com">plolex144@gmail.com</a></p>
   </div>
 </section>
 </main>
