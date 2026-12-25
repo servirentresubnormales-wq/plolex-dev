@@ -11,8 +11,6 @@ const en = {
   m1: 'The Sea Before', m2: 'The Eternal Storm', m3: "The Pharaoh's Night",
   q_h: 'What I can make for you', q_p: 'Over 3 years working with Minecraft, now only on events and series.',
   e_h: 'Minecraft events', e_p: 'To play with other creators or with your community. I set up the world, the rules, the challenges and what has to happen at each moment.',
-  e_h2: 'What if chat plays against you?', e_p2: 'ChatControl is a mod I made that links Twitch chat to Minecraft. Your viewers type a number and it changes your game.',
-  ch1: 'A zombie appears', ch2: 'A creeper appears', ch3: 'A thunderstorm starts', ch4: 'You get teleported somewhere else', ch5: 'It rains chickens',
   s1_h: 'Story series', s1_p: 'Chapters, quests and characters, so every stream has something to tell.',
   s2_h: 'Custom hardcore', s2_p: 'Death cutscene, attempt counter and an automatic new world.',
   s3_h: 'Bosses and portals', s3_p: 'Original models, animations and attacks, not the usual ones.',
