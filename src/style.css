@@ -49,6 +49,21 @@ h1 { font-size: clamp(2.7rem, 7.6vw, 5.8rem); max-width: 13ch; text-shadow: 0 4p
 .clips h3 { margin: 26px 8px 8px; }
 .clips p { margin: 0 8px; }
 
+.renders { background: var(--negro); }
+.render { position: relative; margin: 48px 8px 0; box-shadow: 0 0 0 3px var(--blanco); }
+.render img { width: 100%; height: auto; }
+.render .letras { position: absolute; inset: 0; transition: opacity .25s; }
+.render.sin .letras { opacity: 0; visibility: hidden; }
+.cambio { display: flex; gap: 12px; margin: 20px 8px 0; }
+.cambio button { font: 600 1rem/1.2 Rubik, sans-serif; color: var(--blanco); background: var(--panel); border: 0; padding: 12px 18px; min-height: 44px; cursor: pointer; }
+.cambio button:hover { background: #3a3538; }
+.cambio button[aria-pressed='true'] { background: var(--blanco); color: var(--negro); }
+.minis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 32px 8px 0; }
+.minis img { width: 100%; height: auto; }
+.minis a:hover { outline: 3px solid var(--blanco); outline-offset: 3px; }
+.incluye { list-style: none; padding: 0; margin: 40px 8px 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; }
+.incluye li { padding: 16px 0; border-top: 2px solid #3a3538; font-size: 1.1rem; }
+
 .mundos { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--negro); }
 .mundos figure { position: relative; overflow: hidden; }
 .mundos img { width: 100%; height: clamp(220px, 32vw, 460px); object-fit: cover; }
@@ -94,6 +109,8 @@ footer { padding: 28px var(--lado) 40px; background: var(--negro); color: var(--
 @media (max-width: 900px) {
   .clips { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(74vw, 320px); overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(var(--lado) * -1); padding: 8px var(--lado) 20px; }
   .clips article { scroll-snap-align: center; }
+  .minis { grid-template-columns: 1fr 1fr; }
+  .incluye { grid-template-columns: 1fr; }
   .mundos { grid-template-columns: 1fr; }
   .evento, .contacto { grid-template-columns: 1fr; }
   .tarjeta { margin-top: 56px; }
