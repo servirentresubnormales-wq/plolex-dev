@@ -60,7 +60,12 @@ h1 { font-size: clamp(2.7rem, 7.6vw, 5.8rem); max-width: 13ch; text-shadow: 0 4p
 .cambio button[aria-pressed='true'] { background: var(--blanco); color: var(--negro); }
 .minis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 32px 8px 0; }
 .minis img { width: 100%; height: auto; }
-.minis a:hover { outline: 3px solid var(--blanco); outline-offset: 3px; }
+.minis a:hover, .formatos a:hover { outline: 3px solid var(--blanco); outline-offset: 3px; }
+.encargo { margin: 64px 8px 0; }
+.encargo h3 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); }
+.encargo p { margin-top: 12px; font-size: 1.1rem; }
+.formatos { display: grid; grid-template-columns: 16fr 7.2fr 5.0625fr; gap: 16px; margin-top: 28px; }
+.formatos img { width: 100%; height: auto; }
 .incluye { list-style: none; padding: 0; margin: 40px 8px 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; }
 .incluye li { padding: 16px 0; border-top: 2px solid #3a3538; font-size: 1.1rem; }
 
@@ -110,6 +115,8 @@ footer { padding: 28px var(--lado) 40px; background: var(--negro); color: var(--
   .clips { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(74vw, 320px); overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(var(--lado) * -1); padding: 8px var(--lado) 20px; }
   .clips article { scroll-snap-align: center; }
   .minis { grid-template-columns: 1fr 1fr; }
+  .formatos { grid-template-columns: 7.2fr 5.0625fr; }
+  .formatos a:first-child { grid-column: 1 / -1; }
   .incluye { grid-template-columns: 1fr; }
   .mundos { grid-template-columns: 1fr; }
   .evento, .contacto { grid-template-columns: 1fr; }

@@ -10,6 +10,7 @@ const en = {
   c3_h: 'Three portals, three worlds', c3_p: 'Portals that build themselves stone by stone and lead to worlds with their own guardian, armor and music.',
   r_h: 'Renders for your socials', r_p: 'Images with your skin to announce your series, event or stream. These are from Lost Sands, my own modpack.',
   r_si: 'With title', r_no: 'Without title',
+  r_eh: 'A real commission', r_ep: 'The poster for “Hasta encontrarte”, the series by ErDanieehh and EliiPocoyoo. The same render for X, Instagram and stories.',
   r_a: 'With and without the title, so you can use it anywhere', r_b: 'In landscape, for Instagram and for stories', r_c: 'With its own lettering, matched to your project',
   m1: 'The Sea Before', m2: 'The Eternal Storm', m3: "The Pharaoh's Night",
   q_h: 'What I do', q_p: 'Over 3 years working with Minecraft, now on events, series and renders.',
