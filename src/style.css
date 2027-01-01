@@ -85,10 +85,12 @@ figcaption { color: var(--humo); margin-top: 12px; }
 .minis { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 
 #hago { padding-block: var(--aire); }
-.servicios { margin-top: clamp(32px, 4vw, 56px); }
-.servicios div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px clamp(32px, 5vw, 96px); align-items: baseline; padding: 20px 0; border-top: 2px solid var(--rojo-hondo); }
-.servicios dt { font-size: clamp(1.5rem, 2.5vw, 2.3rem); font-weight: 700; line-height: 1.15; letter-spacing: -.015em; }
-.servicios dd { margin: 0; font-size: 1.1rem; max-width: 52ch; }
+.servicios { list-style: none; padding: 0; margin-top: clamp(32px, 4vw, 56px); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 5vw, 72px) clamp(12px, 1.6vw, 24px); }
+.servicios img { width: 100%; height: auto; }
+.servicios .largo { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(12px, 1.6vw, 24px); align-items: baseline; }
+.servicios .largo img { grid-column: 1 / -1; }
+.servicios h3 { font-size: clamp(1.5rem, 2.5vw, 2.3rem); line-height: 1.15; letter-spacing: -.015em; margin: 18px 0 6px; }
+.servicios p { font-size: 1.1rem; max-width: 50ch; }
 
 .claro { background: var(--blanco); color: var(--negro); padding-block: var(--aire); }
 .dudas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px clamp(32px, 5vw, 96px); margin-top: clamp(32px, 4vw, 56px); }
@@ -117,7 +119,7 @@ footer p { max-width: none; }
 @media (max-width: 760px) {
   .barra { gap: 18px; }
   .marca { font-size: 1.2rem; gap: 9px; }
-  .portada-texto, .ficha, .servicios div, .dudas, .contacto .ancho { grid-template-columns: 1fr; }
+  .portada-texto, .ficha, .servicios, .servicios .largo, .dudas, .contacto .ancho { grid-template-columns: 1fr; }
   .dudas { gap: 30px; }
   .cine video { aspect-ratio: 4/3; }
   .mundos { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
