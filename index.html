@@ -3,31 +3,30 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Plolex Dev | Minecraft a medida para streamers</title>
-<meta name="description" content="Eventos, series y renders de Minecraft a medida para streamers y youtubers: historia, hardcore, jefes y cinemáticas. Discord: plolex" />
+<title>Plolex Dev | Eventos, series y renders de Minecraft</title>
+<meta name="description" content="Soy Plolex. Hago eventos, series y renders de Minecraft para streamers y youtubers. Discord: plolex" />
 <meta name="theme-color" content="#a62843" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Plolex Dev | Minecraft a medida para streamers" />
-<meta property="og:description" content="Eventos, series y renders de Minecraft a medida: historia, hardcore, jefes y cinemáticas. Discord: plolex" />
+<meta property="og:title" content="Plolex Dev | Eventos, series y renders de Minecraft" />
+<meta property="og:description" content="Soy Plolex. Hago eventos, series y renders de Minecraft para streamers y youtubers. Discord: plolex" />
 <meta property="og:url" content="https://servirentresubnormales-wq.github.io/plolex-dev/" />
-<meta property="og:image" content="https://servirentresubnormales-wq.github.io/plolex-dev/media/portada.jpg" />
+<meta property="og:image" content="https://servirentresubnormales-wq.github.io/plolex-dev/media/compartir.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://servirentresubnormales-wq.github.io/plolex-dev/" />
 <link rel="icon" type="image/png" href="/favicon.png" />
-<link rel="preload" href="/fonts/pixelify.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
 <a class="saltar" href="#trabajos" data-t="saltar">Saltar a los trabajos</a>
 
 <header class="barra">
-  <a class="marca" href="#inicio"><img src="/media/logo.png" alt="" width="44" height="44" />Plolex Dev</a>
+  <a class="marca" href="#inicio"><img src="/media/logo.png" alt="" width="40" height="40" />Plolex Dev</a>
   <nav aria-label="Secciones">
     <a href="#trabajos" data-t="nav1">Trabajos</a>
     <a href="#renders" data-t="nav6">Renders</a>
     <a href="#hago" data-t="nav2">Qué hago</a>
-    <a href="#trabajo" data-t="nav3">Cómo trabajo</a>
-    <a href="#pago" data-t="nav5">Presupuesto</a>
+    <a href="#pago" data-t="nav5">Precio y pago</a>
     <a href="#contacto" data-t="nav4">Contacto</a>
   </nav>
   <button class="idioma" type="button" id="idioma" lang="en" aria-label="Switch to English">English</button>
@@ -35,157 +34,132 @@
 
 <main>
 <section class="portada" id="inicio">
-  <video id="fondo" src="/media/portada.mp4" poster="/media/portada.jpg" autoplay muted loop playsinline aria-hidden="true" tabindex="-1"></video>
   <div class="portada-texto">
-    <h1 data-t="h1">Tu Minecraft, hecho para tu directo</h1>
-    <p data-t="sub">Hago eventos y series a medida para streamers y youtubers, con historia, jefes y cinemáticas, y los renders para anunciarlos. Tú solo tienes que jugarlo.</p>
-    <div class="acciones">
-      <button class="boton claro" type="button" data-copiar="plolex" data-t="copiar">Copiar mi Discord: plolex</button>
-      <a class="boton" href="#trabajos" data-t="ver">Ver trabajos</a>
+    <h1 data-t="h1">Eventos y series de Minecraft para tu canal</h1>
+    <div class="intro">
+      <p data-t="sub">Soy Plolex. Monto el mundo, los jefes y las cinemáticas, y hago los renders para anunciarlo. Llevo más de tres años con Minecraft.</p>
+      <button class="boton" type="button" data-copiar="plolex" data-t="copiar">Copiar mi Discord: plolex</button>
     </div>
   </div>
-  <button class="pausa" type="button" id="pausa" data-t="pausa">Pausar vídeo</button>
+  <picture>
+    <source media="(max-width: 700px)" srcset="/media/taller-movil.jpg" />
+    <img src="/media/taller.jpg" alt="Render: mi personaje en su taller, con la maqueta de un coloso de arenisca sobre la mesa y dos pantallas con código" width="2000" height="922" />
+  </picture>
 </section>
 
-<section class="bloque" id="trabajos">
-  <h2 data-t="t_h">Míralo en acción</h2>
-  <p class="entrada" data-t="t_p">Tres clips grabados dentro del juego. Dale al play, tienen sonido.</p>
-  <div class="clips">
-    <article>
-      <video src="/media/muerte.mp4" poster="/media/muerte.jpg" controls playsinline preload="none" aria-label="Clip: el mundo se deshace al morir"></video>
-      <h3 data-t="c1_h">El mundo se deshace</h3>
-      <p data-t="c1_p">Al morir, el mundo se rompe bloque a bloque, sube el contador de intentos y empieza otro con semilla nueva. Todo solo.</p>
-    </article>
-    <article>
-      <video src="/media/perro.mp4" poster="/media/perro.jpg" controls playsinline preload="none" aria-label="Clip: un dragón se lleva a tu perro"></video>
-      <h3 data-t="c2_h">Un dragón se lleva a tu perro</h3>
-      <p data-t="c2_p">Un hardcore con un motivo para pasárselo: tienes que ir al End a por él, y si mueres empiezas de cero.</p>
-    </article>
-    <article>
-      <video src="/media/portales.mp4" poster="/media/portales.jpg" controls playsinline preload="none" aria-label="Clip: tres portales animados"></video>
-      <h3 data-t="c3_h">Tres portales, tres mundos</h3>
-      <p data-t="c3_p">Portales que se montan piedra a piedra y llevan a mundos con su propio guardián, armadura y música.</p>
-    </article>
+<section class="obra" id="trabajos">
+  <div class="ancho ficha">
+    <h2>Lost Sands</h2>
+    <div>
+      <p class="grande" data-t="l_p">Mi modpack. Un desierto que hace tres mil años era un mar, tres llaves que encontrar y tres portales que nadie debió abrir.</p>
+      <p><a href="https://youtu.be/i7bzNhy89VY" target="_blank" rel="noopener" data-t="l_v">Ver el tráiler en YouTube (2 minutos)</a></p>
+      <dl>
+        <div><dt data-t="l1">Hecho por mí</dt><dd data-t="l1d">Mundos, jefes, portales, historia y tráiler</dd></div>
+        <div><dt data-t="l2">Estado</dt><dd data-t="l2d">Gratis, sale muy pronto</dd></div>
+      </dl>
+    </div>
   </div>
+  <div class="cine">
+    <video id="bucle" src="/media/lostsands.mp4" poster="/media/lostsands.jpg" muted loop playsinline preload="none" aria-label="Escenas de Lost Sands: portales que se montan solos y un coloso de arenisca"></video>
+    <button class="pausa" type="button" id="pausa" data-t="pausa">Pausar vídeo</button>
+  </div>
+  <div class="mundos">
+    <figure><img src="/media/mundo-mar.jpg" alt="Ciudad sumergida de torres verdes con tejados dorados" loading="lazy" width="1280" height="550" /><figcaption data-t="m1">El Mar de Antes</figcaption></figure>
+    <figure><img src="/media/mundo-tormenta.jpg" alt="Islas flotantes con torres moradas bajo una tormenta" loading="lazy" width="1280" height="550" /><figcaption data-t="m2">La Tormenta Eterna</figcaption></figure>
+    <figure><img src="/media/mundo-noche.jpg" alt="Pirámide de noche con un gran ojo verde en el cielo" loading="lazy" width="1280" height="550" /><figcaption data-t="m3">La Noche del Faraón</figcaption></figure>
+  </div>
+</section>
+
+<section class="ancho hardcore">
+  <div class="texto">
+    <h2 data-t="d_h">Un hardcore que se rompe al morir</h2>
+    <p class="grande" data-t="d_p">Encargo para un streamer. Mueres y el mundo se deshace bloque a bloque, sube el contador de vidas y aparece otro con semilla nueva. Nadie tiene que tocar nada.</p>
+    <p data-t="d_p2">Le faltaba un motivo para pasárselo, así que un dragón se lleva a tu perro y hay que ir al End a por él.</p>
+  </div>
+  <figure>
+    <video src="/media/muerte.mp4" poster="/media/muerte.jpg" controls playsinline preload="none" aria-label="Clip: el mundo se deshace al morir"></video>
+    <figcaption data-t="c1_h">La muerte</figcaption>
+  </figure>
+  <figure>
+    <video src="/media/perro.mp4" poster="/media/perro.jpg" controls playsinline preload="none" aria-label="Clip: un dragón se lleva a tu perro"></video>
+    <figcaption data-t="c2_h">El secuestro del perro</figcaption>
+  </figure>
 </section>
 
 <section class="renders" id="renders">
-  <div class="bloque">
-    <h2 data-t="r_h">Renders para tus redes</h2>
-    <p class="entrada" data-t="r_p">Imágenes con tu skin para anunciar tu serie, tu evento o tu directo. Estas son de Lost Sands, mi modpack.</p>
-    <div class="render" id="render">
-      <img src="/media/render-coloso.jpg" alt="Render: mi personaje se enfrenta a un coloso de arenisca al atardecer" loading="lazy" width="1920" height="1080" />
-      <img class="letras" src="/media/render-coloso-letras.jpg" alt="El mismo render con el título Lost Sands y la frase «Nadie ha salido de este desierto»" loading="lazy" width="1920" height="1080" />
+  <div class="ancho">
+    <div class="ficha">
+      <h2 data-t="r_h">Renders y carteles</h2>
+      <p class="grande" data-t="r_p">Con tu skin y tu título, para anunciar una serie, un evento o un directo. Te los doy con letras y sin ellas, en los tamaños que uses.</p>
     </div>
-    <div class="cambio">
-      <button type="button" data-letras="si" aria-pressed="true" data-t="r_si">Con letras</button>
-      <button type="button" data-letras="no" aria-pressed="false" data-t="r_no">Sin letras</button>
-    </div>
-    <div class="minis">
-      <a href="media/render-portal.jpg" target="_blank" rel="noopener"><img src="/media/render-portal-mini.jpg" alt="Render: portal morado con rayos y una espada de la tormenta" loading="lazy" width="800" height="450" /></a>
-      <a href="media/render-mar.jpg" target="_blank" rel="noopener"><img src="/media/render-mar-mini.jpg" alt="Render: ciudad bajo el mar con medusas y peces" loading="lazy" width="800" height="450" /></a>
-      <a href="media/render-fuego.jpg" target="_blank" rel="noopener"><img src="/media/render-fuego-mini.jpg" alt="Render: guardián de fuego con un martillo gigante" loading="lazy" width="800" height="450" /></a>
-      <a href="media/render-noche.jpg" target="_blank" rel="noopener"><img src="/media/render-noche-mini.jpg" alt="Render: portal verde y guardián dorado de noche" loading="lazy" width="800" height="450" /></a>
-    </div>
-    <div class="encargo">
-      <h3 data-t="r_eh">Un encargo de verdad</h3>
-      <p data-t="r_ep">El cartel de «Hasta encontrarte», la serie de ErDanieehh y EliiPocoyoo. El mismo render para X, Instagram e historias.</p>
+    <figure class="cartel">
       <div class="formatos">
         <a href="media/cerezos-horizontal.jpg" target="_blank" rel="noopener"><img src="/media/cerezos-horizontal-mini.jpg" alt="Cartel horizontal de Hasta encontrarte: dos jugadores y su perrita junto a una hoguera, bajo cerezos con luces" loading="lazy" width="1100" height="619" /></a>
         <a href="media/cerezos-instagram.jpg" target="_blank" rel="noopener"><img src="/media/cerezos-instagram-mini.jpg" alt="El mismo cartel en vertical para Instagram" loading="lazy" width="640" height="800" /></a>
         <a href="media/cerezos-historia.jpg" target="_blank" rel="noopener"><img src="/media/cerezos-historia-mini.jpg" alt="El mismo cartel a pantalla completa para historias" loading="lazy" width="480" height="853" /></a>
       </div>
+      <figcaption data-t="r_ep">«Hasta encontrarte», temporada 2. Cartel para ErDanieehh y EliiPocoyoo en horizontal, Instagram e historia.</figcaption>
+    </figure>
+    <figure class="grupo">
+      <div class="render" id="render">
+        <img src="/media/render-coloso.jpg" alt="Render: mi personaje se enfrenta a un coloso de arenisca al atardecer" loading="lazy" width="1920" height="1080" />
+        <img class="letras" src="/media/render-coloso-letras.jpg" alt="El mismo render con el título Lost Sands y la frase «Nadie ha salido de este desierto»" loading="lazy" width="1920" height="1080" />
+      </div>
+      <div class="pie">
+        <p data-t="r_c">El coloso de Lost Sands, con su título y limpio.</p>
+        <div class="cambio">
+          <button type="button" data-letras="si" aria-pressed="true" data-t="r_si">Con letras</button>
+          <button type="button" data-letras="no" aria-pressed="false" data-t="r_no">Sin letras</button>
+        </div>
+      </div>
+    </figure>
+    <div class="minis">
+      <a href="media/render-fuego.jpg" target="_blank" rel="noopener"><img src="/media/render-fuego-mini.jpg" alt="Render: guardián de fuego con un martillo gigante" loading="lazy" width="1100" height="619" /></a>
+      <a href="media/render-mar.jpg" target="_blank" rel="noopener"><img src="/media/render-mar-mini.jpg" alt="Render: ciudad bajo el mar con medusas y peces" loading="lazy" width="1100" height="619" /></a>
+      <a href="media/render-portal.jpg" target="_blank" rel="noopener"><img src="/media/render-portal-mini.jpg" alt="Render: portal morado con rayos y una espada de la tormenta" loading="lazy" width="1100" height="619" /></a>
+      <a href="media/render-noche.jpg" target="_blank" rel="noopener"><img src="/media/render-noche-mini.jpg" alt="Render: portal verde y guardián dorado de noche" loading="lazy" width="1100" height="619" /></a>
     </div>
-    <ul class="incluye">
-      <li data-t="r_a">Con y sin letras, para que lo uses donde quieras</li>
-      <li data-t="r_b">En horizontal, para Instagram y para historias</li>
-      <li data-t="r_c">Con un título propio, a juego con tu proyecto</li>
-    </ul>
   </div>
 </section>
 
-<section class="mundos" aria-label="Mundos propios">
-  <figure><img src="/media/mundo-mar.jpg" alt="Ciudad sumergida de torres verdes con tejados dorados" loading="lazy" width="1280" height="550" /><figcaption data-t="m1">El Mar de Antes</figcaption></figure>
-  <figure><img src="/media/mundo-tormenta.jpg" alt="Islas flotantes con torres moradas bajo una tormenta" loading="lazy" width="1280" height="550" /><figcaption data-t="m2">La Tormenta Eterna</figcaption></figure>
-  <figure><img src="/media/mundo-noche.jpg" alt="Pirámide de noche con un gran ojo verde en el cielo" loading="lazy" width="1280" height="550" /><figcaption data-t="m3">La Noche del Faraón</figcaption></figure>
-</section>
-
-<section class="bloque" id="hago">
-  <h2 data-t="q_h">Qué hago</h2>
-  <p class="entrada" data-t="q_p">Más de 3 años trabajando con Minecraft, ahora en eventos, series y renders.</p>
-  <div class="evento">
-    <div>
-      <h3 data-t="e_h">Eventos de Minecraft</h3>
-      <p data-t="e_p">Para jugar con otros creadores o con tu comunidad. Preparo el mundo, las reglas, las pruebas y lo que tiene que pasar en cada momento.</p>
-    </div>
-    <img src="/media/evento.jpg" alt="Portal morado abierto en plena tormenta" loading="lazy" width="900" height="550" />
-  </div>
+<section class="ancho" id="hago">
+  <h2 data-t="q_h">Qué me puedes pedir</h2>
   <dl class="servicios">
-    <div><dt data-t="s1_h">Series con historia</dt><dd data-t="s1_p">Capítulos, misiones y personajes para que cada directo tenga algo que contar.</dd></div>
-    <div><dt data-t="s2_h">Hardcore a medida</dt><dd data-t="s2_p">Cinemática de muerte, contador de intentos y mundo nuevo automático.</dd></div>
-    <div><dt data-t="s3_h">Jefes y portales</dt><dd data-t="s3_p">Modelos, animaciones y ataques propios, no los de siempre.</dd></div>
-    <div><dt data-t="s4_h">Menús y marco de cámara</dt><dd data-t="s4_p">El menú del juego y el marco de tu directo, con tu nombre y el mismo estilo.</dd></div>
-    <div><dt data-t="s6_h">Renders</dt><dd data-t="s6_p">Imágenes con tu skin y tu título para anunciar tu serie, tu evento o tu directo.</dd></div>
-    <div><dt data-t="s5_h">El servidor del evento</dt><dd data-t="s5_p">Montado solo para ese día y para tus invitados, con todo probado antes.</dd></div>
+    <div><dt data-t="e_h">Un evento</dt><dd data-t="e_p">Mundo, reglas, pruebas y lo que pasa en cada momento. El servidor lo monto solo para ese día y para tus invitados, y lo pruebo antes.</dd></div>
+    <div><dt data-t="s1_h">Una serie</dt><dd data-t="s1_p">Con capítulos, misiones y personajes. Cada directo termina en algo que continúa al siguiente.</dd></div>
+    <div><dt data-t="s2_h">Un hardcore</dt><dd data-t="s2_p">Con su cinemática de muerte, su contador y un mundo nuevo en cada intento.</dd></div>
+    <div><dt data-t="s3_h">Un jefe o un portal</dt><dd data-t="s3_p">Modelo, animaciones, ataques y sonido, para meterlo en lo que ya tienes.</dd></div>
+    <div><dt data-t="s4_h">Un menú o un marco de cámara</dt><dd data-t="s4_p">Con tu nombre, y los dos con el mismo estilo.</dd></div>
+    <div><dt data-t="s6_h">Un render</dt><dd data-t="s6_p">Suelto, o el juego completo para toda la temporada.</dd></div>
   </dl>
 </section>
 
-<section class="trabajo" id="trabajo">
-  <div class="bloque">
-    <h2 data-t="w_h">Cómo trabajo</h2>
-    <p class="entrada" data-t="w_p">De tu primer mensaje al directo, en cinco pasos.</p>
-    <ol class="pasos">
-      <li><h3 data-t="w1_h">Me cuentas tu idea y tu presupuesto</h3><p data-t="w1_p">Por Discord. Vale con una frase, lo que te quieres gastar, tu versión de Minecraft y la fecha del directo.</p></li>
-      <li><h3 data-t="w2_h">Me ajusto a tu presupuesto</h3><p data-t="w2_p">Te digo por escrito qué puedo hacer con ese dinero y para cuándo. Si no te encaja, no pagas nada.</p></li>
-      <li><h3 data-t="w3_h">Pagas la mitad y empiezo</h3><p data-t="w3_p">Te voy enseñando cómo queda, en vídeo o en imágenes, para que no haya sorpresas.</p></li>
-      <li><h3 data-t="w4_h">Pides tus cambios</h3><p data-t="w4_p">Tienes dos rondas de cambios incluidas en el precio.</p></li>
-      <li><h3 data-t="w5_h">Pagas el resto y te lo entrego</h3><p data-t="w5_p">Recibes el archivo listo para instalar y te explico cómo ponerlo. Si es un render, las imágenes en alta calidad.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="bloque" id="pago">
-  <h2 data-t="p_h">Tú pones el presupuesto</h2>
-  <p class="entrada" data-t="p_p">Dime cuánto te quieres gastar y te propongo lo mejor que puedo hacer con eso. Lo que acordemos es lo que pagas: no sube a mitad del trabajo.</p>
-  <div class="pago">
-    <div>
-      <h3 data-t="p1_h">Cómo me ajusto</h3>
-      <ul>
-        <li data-t="p1_a">Si es pequeño, hacemos una sola cosa bien hecha, como un render, una cinemática o un menú</li>
-        <li data-t="p1_b">Si es más grande, añadimos jefes, mundos o una historia entera</li>
-        <li data-t="p1_c">Si tu idea no cabe, te digo qué quitar o cómo hacerla por partes</li>
-        <li data-t="p1_d">Si no llega para hacerlo bien, te lo digo antes de que pagues</li>
-      </ul>
-    </div>
-    <div>
-      <h3 data-t="p2_h">Cómo se paga</h3>
-      <ul>
-        <li data-t="p2_a">La mitad antes de empezar</li>
-        <li data-t="p2_b">La otra mitad al terminar, antes de recibir el archivo final</li>
-        <li data-t="p2_c">Por PayPal, Bizum o transferencia, lo que acordemos por Discord</li>
-        <li data-t="p2_d">Si luego quieres añadir algo nuevo, lo hablamos antes de hacerlo</li>
-      </ul>
+<section class="claro" id="pago">
+  <div class="ancho">
+    <h2 data-t="p_h">Precio y pago</h2>
+    <div class="dudas">
+      <div><h3 data-t="p1">¿Cuánto cuesta?</h3><p data-t="p1d">Lo pones tú. Me dices cuánto te quieres gastar y te contesto por escrito qué entra y para qué día. Si aceptas, ese precio ya no sube.</p></div>
+      <div><h3 data-t="p2">¿Y si tengo poco?</h3><p data-t="p2d">Hacemos una sola cosa bien hecha, como un render o una cinemática. Si no llega ni para eso, te lo digo antes de que pagues.</p></div>
+      <div><h3 data-t="p3">¿Cómo se paga?</h3><p data-t="p3d">La mitad para empezar y la otra mitad al terminar, antes de recibir el archivo final. Por PayPal, Bizum o transferencia.</p></div>
+      <div><h3 data-t="p4">¿Puedo pedir cambios?</h3><p data-t="p4d">Sí, dos rondas entran en el precio. Por el camino te mando vídeos e imágenes. Si quieres añadir algo que no estaba, lo hablamos aparte.</p></div>
+      <div><h3 data-t="p5">¿Qué recibo?</h3><p data-t="p5d">El archivo listo para instalar, y te explico cómo ponerlo. De los renders, las imágenes en alta calidad.</p></div>
+      <div><h3 data-t="p6">¿Con quién hablo?</h3><p data-t="p6d">Conmigo, por Discord, desde el primer mensaje hasta que lo tienes instalado.</p></div>
     </div>
   </div>
 </section>
 
 <section class="contacto" id="contacto">
-  <div>
-    <h2 data-t="k_h">Escríbeme</h2>
-    <ol>
-      <li data-t="k1">En Discord, entra en Amigos y pulsa Añadir amigo</li>
-      <li data-t="k2">Pega mi usuario: plolex</li>
-      <li data-t="k3">Mándame este mensaje con tus datos</li>
-    </ol>
-    <p class="mensaje" id="mensaje" data-t="k_m">Hola, vengo de tu web. Quiero un evento, una serie o un render de Minecraft. Mi idea es: ___. Mi presupuesto: ___. Mi versión: ___. Lo necesito para: ___. Mi canal: ___.</p>
-    <button class="boton" type="button" data-copiar="#mensaje" data-t="copiar2">Copiar el mensaje</button>
-  </div>
-  <div class="tarjeta">
+  <div class="ancho">
     <img class="skin" src="/media/skin.png" alt="Mi personaje de Minecraft, con camiseta y pañuelo rojos y pantalón negro de manchas rojas" width="320" height="640" loading="lazy" />
-    <p class="usuario"><span>Discord</span>plolex</p>
-    <button class="boton claro" type="button" data-copiar="plolex" data-t="copiar">Copiar mi Discord: plolex</button>
-    <a href="https://www.youtube.com/channel/UCd7iAvD15a_olcw6QN2hpoQ" target="_blank" rel="noopener" data-t="k_y">Ver mi YouTube</a>
-    <p class="correo"><span data-t="k_c">¿No usas Discord?</span> <a href="mailto:plolex144@gmail.com">plolex144@gmail.com</a></p>
+    <div>
+      <h2 data-t="k_h">Escríbeme por Discord</h2>
+      <p class="usuario">plolex</p>
+      <button class="boton" type="button" data-copiar="plolex" data-t="copiar3">Copiar usuario</button>
+      <p class="guia" data-t="k1">En Discord, ve a Amigos, pulsa Añadir amigo y pégalo. Si no sabes por dónde empezar, mándame esto:</p>
+      <p class="mensaje" id="mensaje" data-t="k_m">Hola, vengo de tu web. Quiero un evento, una serie o un render de Minecraft. Mi idea es: ___. Mi presupuesto: ___. Mi versión: ___. Lo necesito para: ___. Mi canal: ___.</p>
+      <button class="enlace" type="button" data-copiar="#mensaje" data-t="copiar2">Copiar el mensaje</button>
+      <p class="otros"><a href="mailto:plolex144@gmail.com">plolex144@gmail.com</a> <a href="https://www.youtube.com/@plolexdev" target="_blank" rel="noopener">YouTube</a> <a href="https://x.com/plolexdev" target="_blank" rel="noopener">X</a></p>
+    </div>
   </div>
 </section>
 </main>

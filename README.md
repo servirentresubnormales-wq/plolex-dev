@@ -1,6 +1,6 @@
 # Plolex Dev
 
-Portafolio: eventos y series de Minecraft a medida para streamers y youtubers.
+Portafolio: eventos, series y renders de Minecraft para streamers y youtubers.
 
 - Textos: `index.html` (español) y `src/main.js` (inglés).
 - Colores y diseño: `src/style.css`.
